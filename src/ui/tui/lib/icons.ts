@@ -1,0 +1,55 @@
+/**
+ * Icon library — wraps the `figures` package for cross-platform
+ * Unicode symbols with automatic Windows fallbacks.
+ */
+import figures from "figures";
+
+export const icons = {
+  tick: figures.tick,
+  cross: figures.cross,
+  warning: figures.warning,
+  info: figures.info,
+  pointer: figures.pointer,
+  bullet: figures.dot,
+  arrowRight: figures.arrowRight,
+  arrowLeft: figures.arrowLeft,
+  arrowUp: figures.arrowUp,
+  arrowDown: figures.arrowDown,
+  star: figures.star,
+  sparkle: figures.star,
+  heart: figures.heart,
+  smiley: figures.smiley,
+  lozenge: figures.lozenge,
+  diamond: figures.lozenge,
+  lozengeOutline: figures.lozengeOutline,
+  circle: figures.circle,
+  circleFilled: figures.circleFilled,
+  circleDotted: figures.circleDotted,
+  squareSmall: figures.squareSmall,
+  squareSmallFilled: figures.squareSmallFilled,
+  square: figures.square,
+  line: figures.line,
+  lineVertical: figures.lineVertical,
+  lineCross: figures.lineCross,
+  lineDownRight: figures.lineDownRight,
+  lineDownLeft: figures.lineDownLeft,
+  lineUpRight: figures.lineUpRight,
+  lineUpLeft: figures.lineUpLeft,
+  command: figures.hamburger,
+  radioOn: figures.radioOn,
+  radioOff: figures.radioOff,
+  checkboxOn: figures.checkboxOn,
+  checkboxOff: figures.checkboxOff,
+  play: figures.play,
+  hamburger: figures.hamburger,
+  ellipsis: figures.ellipsis,
+  triangleRight: figures.triangleRight,
+  triangleLeft: figures.triangleLeft,
+  gear: figures.squareSmallFilled,
+  session: "📂",
+  key: figures.squareSmallFilled,
+  dash: figures.line,
+  corner: figures.lineUpRight,
+} as const;
+
+export type IconKey = keyof typeof icons;
